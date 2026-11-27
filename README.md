@@ -43,4 +43,4 @@ prediction_sets = calibrator.predict_sets(beliefs)
 
 ## License
 
-No open-source license has been granted for this copy.
+Released under the [MIT License](LICENSE).
